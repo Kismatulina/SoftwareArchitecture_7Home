@@ -1,0 +1,31 @@
+﻿@model List<SPAWebApplication.Models.Employee>
+<div class="page-container">
+    <h1 style="align-self: center;">Home</h1>
+    <p>
+        Main application page.
+    </p>
+    <button type="button" class="btn btn-primary">Add new</button>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Name</th>
+                <th scope="col">Age</th>
+                <th scope="col">Portfolio</th> 
+                <th scope="col">Services</th> 
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var employee in Model)
+            {
+                <tr>
+                    <th scope="row">@employee.Id</th>
+                    <td>@employee.Name</td>
+                    <td>@employee.Age</td>
+                    <td>Portfolio @employee.Id</td> 
+                    <td>Services for @employee.Name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
